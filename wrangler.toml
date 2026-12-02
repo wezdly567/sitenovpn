@@ -1,0 +1,11 @@
+name = "codesolver-proxy"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[vars]
+# Впишите адрес вашего сайта, например "https://username.github.io"
+ALLOWED_ORIGINS = "https://wezdly567.github.io"
+
+# Если Groq отдаёт 403 из-за региона — раскомментируйте, чтобы воркер работал из Европы:
+# [placement]
+# region = "aws:eu-central-1"
