@@ -387,7 +387,7 @@ const MODEL = "openai/gpt-oss-120b";
 // Адрес прокси (Cloudflare Worker). Пусто — тот же сайт (локальный node server.js).
 // ВНИМАНИЕ: ключ в этом файле виден любому, кто откроет сайт.
 const GROQ_KEY = ""; // ключ теперь хранится только в прокси (Cloudflare Worker)
-const PROXY = "https://ВАШ-ВОРКЕР.ВАШ-АККАУНТ.workers.dev"; // <-- вставьте адрес воркера после деплоя
+const PROXY = "https://codesolver-proxy.m0ter.workers.dev"; // <-- вставьте адрес воркера после деплоя
 const GROQ_URL = PROXY + "/ai";
 const PV = { groq: { n: "Groq" } };
 let prov = "groq";
@@ -1694,3 +1694,4 @@ $("lib").innerHTML = '<option value="">📚 Готовая задача из б�
 </script>
 </body>
 </html>
+
